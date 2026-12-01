@@ -1,6 +1,6 @@
 <div align="center">
 
-  <h1>Mohsen Ali</h1>
+  <h1>pixelinc</h1>
 
   <p><b>Software Developer at <a href="https://pixelinc.site">Pixel Inc</a></b></p>
 
